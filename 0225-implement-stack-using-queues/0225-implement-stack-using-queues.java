@@ -1,29 +1,30 @@
 class MyStack {
-    Queue<Integer> q = new LinkedList<>();
+    Queue<Integer> list = new LinkedList<>();
 
     public MyStack() {
         
     }
     
     public void push(int x) {
-        int size = q.size();
-        q.add(x);
-        for(int i =0; i<size; i++){
-            q.add(q.remove());
+
+        int size = list.size();
+        list.add(x);
+
+        for(int i=0; i<size; i++){
+            list.add(list.remove());
         }
     }
     
     public int pop() {
-        return q.remove();
+       return list.remove();
     }
     
     public int top() {
-        return q.peek();
-        
+        return list.peek();
     }
     
     public boolean empty() {
-        return q.isEmpty();
+        return list.isEmpty();
     }
 }
 
