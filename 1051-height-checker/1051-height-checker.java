@@ -1,7 +1,12 @@
 class Solution {
     public int heightChecker(int[] heights) {
-        int[] ex= heights.clone();
+       
+        int[] ex= new int[heights.length];
+        for(int i=0; i<heights.length; i++){
+            ex[i]=heights[i];
+        }
         Arrays.sort(ex);
+        
 
         int count =0;
         for(int i=0; i<heights.length; i++){
